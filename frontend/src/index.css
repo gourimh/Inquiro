@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Reset styles and global layout */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  @apply bg-gray-100 text-gray-800 antialiased;
+}
+
+/* Sidebar and layout specific fixes */
+a {
+  @apply no-underline text-white;
+}
