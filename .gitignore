@@ -1,0 +1,19 @@
+﻿# Node
+node_modules/
+dist/
+.env
+
+# Python (if any)
+__pycache__/
+*.pyc
+venv/
+
+# Logs
+*.log
+
+# VS Code settings
+.vscode/
+
+# OS junk
+Thumbs.db
+.DS_Store
